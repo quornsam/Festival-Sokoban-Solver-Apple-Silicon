@@ -1,0 +1,16 @@
+FESTIVAL TESTER APPLICATION LICENCE
+
+Copyright (c) 2026 Sam Cornwell. All rights reserved.
+
+Permission is granted to download, install and use the compiled Festival Tester application, and to redistribute unmodified copies of the official release, provided that:
+
+1. the application is distributed without charge;
+2. the application, credits, copyright information and third-party notices remain intact;
+3. the application is not represented as the work of another person or organisation; and
+4. modified versions are not distributed under the Festival Tester name without written permission from Sam Cornwell.
+
+No permission is granted under this licence to remove attribution, sell the application, bundle it with paid products, or redistribute modified versions under the same name.
+
+THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE APPLICATION OR ITS USE.
+
+This licence covers the Festival Tester graphical interface, application packaging, documentation and original Festival Tester test packs. It does not replace or alter the terms applying to the Festival solver, Festival3OS modifications, XSokoban levels, or any other third-party material. See THIRD_PARTY_NOTICES.txt.

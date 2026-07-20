@@ -8,7 +8,7 @@ Festival Tester makes it easier to load, inspect, edit, solve and benchmark Soko
 
 Download the current app from the repository's **Releases** page:
 
-[Download the latest release](https://github.com/quornsam/Festival-Tester-Apple-Silicon/releases/latest)
+[Download the latest release](https://github.com/quornsam/Festival-Sokoban-Solver-Apple-Silicon/releases/latest)
 
 Do not use GitHub's automatic **Source code (zip)** download. The working Mac application is the separately attached release file named:
 
